@@ -1,0 +1,108 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: lightblue;
+    font-family: 'Karla';
+    color: hsl(218, 22%, 67%);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+h1, h2, h3 {
+    letter-spacing: -1px;
+}
+
+h1 {
+    color: hsl(179, 62%, 43%);
+}
+
+h2 {
+    color: hsl(71, 73%, 54%);
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    line-height: 1.25;
+}
+
+footer {
+    color: black;
+}
+
+.main-container  {
+    background-color: white;
+    width: 600px;
+    border-radius: 10px;
+}
+
+.description {
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.second-container {
+    display: flex;
+}
+
+.subscription {
+    background-color: hsl(179, 62%, 43%);
+    border-radius: 0px 0px 0px 10px;
+    color: white;
+    width: 300px;
+    height: 250px;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.subscription a {
+    color: white;
+}
+
+.subscription-description {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.why-us {
+    background-color: hsl(179, 59%, 56%);
+    border-radius: 0px 0px 10px 0px;
+    color: white;
+    width: 300px;
+    height: 250px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btn {
+    background-color: hsl(71, 73%, 54%);
+    padding: 10px 80px;
+    border-radius: 5px;
+}
+
+.btn:hover, .btn:active {
+    background-color: hsl(71, 81%, 61%);
+}
+
+.highlight {
+    font-size: 30px;
+}
+
+.attribution {
+    text-align: center;
+}
